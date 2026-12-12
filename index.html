@@ -661,6 +661,9 @@ html.dark .floor{background:linear-gradient(180deg,#1a2520 0 10px,#000 10px 11px
 .m-office{top:58%;left:30%;display:grid;grid-template-columns:repeat(3,5px);gap:3px;padding:5px;border-radius:3px;background:linear-gradient(160deg,#e6c873,#a7802c);box-shadow:0 2px 3px rgba(0,0,0,.45)}
 .m-office i{width:5px;height:5px;border-radius:1px;background:#3b2a08;opacity:.75}
 .dbtn:hover .m-office i:nth-child(5),.dbtn:focus-visible .m-office i:nth-child(5){background:#35f58c;opacity:1;box-shadow:0 0 4px #35f58c}
+.m-app{top:57%;left:30%;width:22%;aspect-ratio:1/1.9;border-radius:6px;background:#0a1a12;box-shadow:0 2px 3px rgba(0,0,0,.45),inset 0 0 0 2px #c9a24a}
+.m-app i{position:absolute;inset:5px 3px;border-radius:3px;background:linear-gradient(160deg,#35f58c,#0f7a43);opacity:.55;transition:opacity .4s,box-shadow .4s}
+.dbtn:hover .m-app i,.dbtn:focus-visible .m-app i{opacity:1;box-shadow:0 0 10px rgba(53,245,140,.7)}
 .m-dock{bottom:0;left:0;right:0;transform:none;height:13%}
 .m-dock i{position:absolute;inset:auto 0 0;height:42%;background:repeating-linear-gradient(-45deg,#e8b923 0 7px,#1a1a1a 7px 14px);box-shadow:inset 0 2px 0 rgba(0,0,0,.3)}
 .m-dock b{position:absolute;left:0;right:0;top:-6%;text-align:center;font:800 clamp(8px,.8vw,11px)/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
@@ -725,7 +728,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
   <button id="menuClose" class="pill" type="button" aria-label="Close menu"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>Close</button>
  </div>
  <div class="mwrap">
-  <ul><li><a class="big" href="#home"><i>01</i><span>Home</span><small>Back to the start</small></a></li><li><a class="big" href="#websites"><i>02</i><span>Websites</span><small>Sites that bring in customers</small></a></li><li><a class="big" href="#software"><i>03</i><span>Business software</span><small>Stock, sales and staff</small></a></li><li><a class="big" href="#export"><i>04</i><span>Export systems</span><small>Software for exporters</small></a></li><li><a class="big" href="#care"><i>05</i><span>Care &amp; support</span><small>Keep it running</small></a></li><li><a class="big" href="#prices"><i>06</i><span>Prices</span><small>Where prices start</small></a></li><li><a class="big" href="#contact"><i>07</i><span>Contact</span><small>Start a project</small></a></li></ul>
+  <ul><li><a class="big" href="#home"><i>01</i><span>Home</span><small>Back to the start</small></a></li><li><a class="big" href="#websites"><i>02</i><span>Websites</span><small>Sites that bring in customers</small></a></li><li><a class="big" href="#software"><i>03</i><span>Business software</span><small>Stock, sales and staff</small></a></li><li><a class="big" href="#apps"><i>04</i><span>Mobile apps</span><small>Apps for Android and iPhone</small></a></li><li><a class="big" href="#care"><i>05</i><span>Care &amp; support</span><small>Keep it running</small></a></li><li><a class="big" href="#prices"><i>06</i><span>Prices</span><small>Where prices start</small></a></li><li><a class="big" href="#contact"><i>07</i><span>Contact</span><small>Start a project</small></a></li></ul>
   <p class="mfoot"><span class="dot"></span>Taking new projects. We reply within 5 hours, Monday to Saturday.</p>
  </div>
 </div>
@@ -740,7 +743,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <div class="hl2"><span class="grey">We build</span>
     <button class="cal" id="cal" type="button" aria-label="Next: what we build">
      <span class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-     <span class="pages"><span class="pg under" id="calU" aria-hidden="true">Business software</span><span class="pg over" id="calO"><span class="face" id="calF">Websites</span><span class="face back" aria-hidden="true"></span></span><span class="sz">Websites</span><span class="sz">Business software</span><span class="sz">Online shops</span><span class="sz">Export systems</span><span class="sz">Care &amp; support</span></span>
+     <span class="pages"><span class="pg under" id="calU" aria-hidden="true">Business software</span><span class="pg over" id="calO"><span class="face" id="calF">Websites</span><span class="face back" aria-hidden="true"></span></span><span class="sz">Websites</span><span class="sz">Business software</span><span class="sz">Mobile apps</span><span class="sz">Online shops</span><span class="sz">Care &amp; support</span></span>
      <span class="calc" aria-hidden="true"><b id="calN">01</b> / 05</span>
     </button>
    </div>
@@ -765,14 +768,14 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
       <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Websites</b></span><span class="motif m-shop"><i>Open</i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
-    <li data-area="software" data-info="{&quot;name&quot;: &quot;Business software&quot;, &quot;sub&quot;: &quot;The back office&quot;, &quot;idea&quot;: &quot;Where the daily work gets done.&quot;, &quot;items&quot;: [&quot;Stock and inventory&quot;, &quot;Point of sale&quot;, &quot;Orders, quotes and invoices&quot;, &quot;Customer records&quot;, &quot;HR and payroll&quot;]}" style="--wood:#0f4a39;--glow:#e8f2ff">
+    <li data-area="software" data-info="{&quot;name&quot;: &quot;Business software&quot;, &quot;sub&quot;: &quot;The back office&quot;, &quot;idea&quot;: &quot;Where the daily work gets done.&quot;, &quot;items&quot;: [&quot;Stock and inventory&quot;, &quot;Point of sale&quot;, &quot;Orders, quotes and invoices&quot;, &quot;Customer records&quot;, &quot;Export systems&quot;]}" style="--wood:#0f4a39;--glow:#e8f2ff">
      <a class="dbtn" href="#software" data-area="software" aria-label="Open the Business software door">
       <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Business<br>software</b></span><span class="motif m-office"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
-    <li data-area="export" data-info="{&quot;name&quot;: &quot;Export systems&quot;, &quot;sub&quot;: &quot;The shipping dock&quot;, &quot;idea&quot;: &quot;Where orders leave for the world.&quot;, &quot;items&quot;: [&quot;A website for buyers abroad&quot;, &quot;Enquiry to quote&quot;, &quot;Order and shipment tracker&quot;, &quot;Product and price lists&quot;, &quot;Buyer records&quot;]}" style="--wood:#0e4a42;--glow:#e3fbff">
-     <a class="dbtn" href="#export" data-area="export" aria-label="Open the Export systems door">
-      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Export<br>systems</b></span><span class="motif m-dock"><b>Dock 03</b><i></i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
+    <li data-area="apps" data-info="{&quot;name&quot;: &quot;Mobile apps&quot;, &quot;sub&quot;: &quot;The app studio&quot;, &quot;idea&quot;: &quot;Where your business fits in a pocket.&quot;, &quot;items&quot;: [&quot;Customer apps&quot;, &quot;Staff apps&quot;, &quot;Android and iPhone&quot;, &quot;Linked to your system&quot;, &quot;Works offline&quot;]}" style="--wood:#0e4a42;--glow:#e3fbff">
+     <a class="dbtn" href="#apps" data-area="apps" aria-label="Open the Mobile apps door">
+      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Mobile<br>apps</b></span><span class="motif m-app"><i></i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
     <li data-area="care" data-info="{&quot;name&quot;: &quot;Care &amp; support&quot;, &quot;sub&quot;: &quot;The engine room&quot;, &quot;idea&quot;: &quot;Where everything is kept running.&quot;, &quot;items&quot;: [&quot;Hosting&quot;, &quot;Updates and security fixes&quot;, &quot;Daily backups&quot;, &quot;Uptime alerts&quot;, &quot;Small changes&quot;]}" style="--wood:#174f33;--glow:#e6ffe9">
@@ -857,7 +860,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <div class="aart"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: a business dashboard with stock, orders and a sales chart"><rect x="10" y="20" width="380" height="280" rx="14" fill="#0b1611" stroke="#1d2d24"/><rect x="10" y="20" width="80" height="280" rx="14" fill="#13241b"/><g fill="#2c4136"><rect x="24" y="50" width="52" height="8" rx="4"/><rect x="24" y="72" width="40" height="8" rx="4"/><rect x="24" y="94" width="46" height="8" rx="4"/><rect x="24" y="116" width="36" height="8" rx="4"/></g><rect x="24" y="50" width="52" height="8" rx="4" fill="#35f58c"/><g font-family="Inter, sans-serif"><rect x="106" y="40" width="84" height="56" rx="8" fill="#13241b"/><text x="118" y="62" font-size="10" fill="#aebbb0">Stock items</text><text x="118" y="84" font-size="18" fill="#e7f2e9">1,240</text><rect x="200" y="40" width="84" height="56" rx="8" fill="#13241b"/><text x="212" y="62" font-size="10" fill="#aebbb0">Orders</text><text x="212" y="84" font-size="18" fill="#e7f2e9">184</text><rect x="294" y="40" width="82" height="56" rx="8" fill="#13241b"/><text x="306" y="62" font-size="10" fill="#aebbb0">Low stock</text><text x="306" y="84" font-size="18" fill="#ffc58a">6</text></g><g fill="#2c4136"><rect x="116" y="200" width="22" height="40"/><rect x="148" y="180" width="22" height="60"/><rect x="180" y="190" width="22" height="50"/><rect x="212" y="160" width="22" height="80"/><rect x="244" y="170" width="22" height="70"/></g><rect x="276" y="135" width="22" height="105" fill="#35f58c"/><path d="M106 240h270" stroke="#1d2d24"/><rect x="106" y="258" width="270" height="12" rx="4" fill="#13241b"/><rect x="106" y="276" width="270" height="12" rx="4" fill="#13241b"/><text x="200" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#aebbb0">Sample numbers</text></svg></div>
   </div>
  </section>
- <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>Stock and inventory</h3><p>Know what you have, where it is and when to reorder.</p></div><div><h3>Point of sale</h3><p>Fast billing at the counter, linked to your stock.</p></div><div><h3>Orders, quotes and invoices</h3><p>Turn an enquiry into a quote, an order and an invoice.</p></div><div><h3>Customer records</h3><p>Every customer&#x27;s details and history in one place.</p></div><div><h3>HR and payroll</h3><p>Staff records, leave and pay, worked out for you.</p></div><div><h3>Custom apps and connections</h3><p>Web and mobile apps, and links between the tools you already use.</p></div></div></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>Stock and inventory</h3><p>Know what you have, where it is and when to reorder.</p></div><div><h3>Point of sale</h3><p>Fast billing at the counter, linked to your stock.</p></div><div><h3>Orders, quotes and invoices</h3><p>Turn an enquiry into a quote, an order and an invoice.</p></div><div><h3>Customer records</h3><p>Every customer&#x27;s details and history in one place.</p></div><div><h3>Export systems</h3><p>Enquiry to quote, orders and shipment tracking for exporters.</p></div><div><h3>HR and payroll</h3><p>Staff records, leave and pay, worked out for you.</p></div><div><h3>Custom apps and connections</h3><p>Web and mobile apps, and links between the tools you already use.</p></div></div></div></section>
  <section class="band" id="software-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
     <article class="card stk" style="--i:0">
      <div class="info"><div class="tags"><span class="tag">Export business</span><span class="tag live">In progress</span></div><h3>An order and shipment tracker for an exporter</h3><p>Staff turn buyer enquiries into written quotes, then follow each order until it ships, with logins, user roles and daily backups.</p><ul><li>Quotes</li><li>Orders</li><li>Shipments</li><li>Staff logins</li></ul></div>
@@ -887,99 +890,47 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
     </svg></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Planned screens, not live data</p></div>
     </article>
     <article class="card stk ph flip" style="--i:1">
-     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your stock, orders or invoices in one simple system</h3><p>Shops, wholesalers, garages, clinics and schools: show us how you work today and we&#x27;ll suggest what would help.</p><a class="btn" href="#contact" data-pick="Business software">Talk about your system</a></div>
+     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your stock, orders or invoices in one simple system</h3><p>Shops, wholesalers, exporters, garages, clinics and schools: show us how you work today and we&#x27;ll suggest what would help.</p><a class="btn" href="#contact" data-pick="Business software">Talk about your system</a></div>
      <div class="dev"><div class="mon"><div class="scr"><div class="phs">Your project here</div></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Open slot</p></div>
     </article>
  </div></div></section>
  <section class="band"><div class="wrap"><div class="head"><h2>Buy, connect or build?</h2></div><div class="cols"><div><h3>Use ready-made software</h3><p>When an existing product fits, we set it up for your business and train your staff.</p></div><div><h3>Connect what you have</h3><p>We link the tools you already use, so nobody types the same thing twice.</p></div><div><h3>Build it for you</h3><p>When your way of working is unique, we build software around it.</p></div></div></div></section>
  <section class="band"><div class="wrap"><div class="head"><h2>Keeping your data safe</h2></div><div class="cols four"><div><h3>Only the right people get in</h3><p>Each person has their own login and sees only what they need.</p></div><div><h3>Your data is backed up</h3><p>Daily backups, and we test that they can be restored.</p></div><div><h3>Software kept up to date</h3><p>Security fixes and updates, so old holes don&#x27;t stay open.</p></div><div><h3>A plan if something goes wrong</h3><p>No one can promise zero risk, so we plan how to recover fast.</p></div></div></div></section>
  <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps"><li><span class="wk">Step 1</span><h3>Understand</h3><p>We watch how the work happens today and where time is lost.</p></li><li><span class="wk">Step 2</span><h3>Choose</h3><p>We suggest buying, connecting or building, and explain why.</p></li><li><span class="wk">Step 3</span><h3>Build and test</h3><p>We build it and test it with your own staff.</p></li><li><span class="wk">Step 4</span><h3>Launch and support</h3><p>Training, a short user guide, 30 days of free fixes, then ongoing care.</p></li></ol></div></section>
- <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Can you work with software we already use?</summary><p>Often, yes. We first check what your current tools allow and tell you honestly if moving to something new would be simpler.</p></details><details><summary>Will my staff manage to use it?</summary><p>We design around the people who will use it, train them, and leave a short guide.</p></details><details><summary>What if our business grows?</summary><p>We plan for change, so new features and users can be added later.</p></details></div></div></section>
+ <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Can you work with software we already use?</summary><p>Often, yes. We first check what your current tools allow and tell you honestly if moving to something new would be simpler.</p></details><details><summary>Will my staff manage to use it?</summary><p>We design around the people who will use it, train them, and leave a short guide.</p></details><details><summary>What if our business grows?</summary><p>We plan for change, so new features and users can be added later.</p></details><details><summary>Do you build systems for exporters?</summary><p>Yes. Enquiries, quotes, orders, shipments and buyer records in one place, with a buyer website on the front if you need one.</p></details></div></div></section>
  <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Business software">Talk about your system<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
  <section class="band nextband"><div class="wrap nextgrid">
-  <a class="nextdoor" href="#export"><span>Next door</span><b>Export systems</b></a>
+  <a class="nextdoor" href="#apps"><span>Next door</span><b>Mobile apps</b></a>
   <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Business software">Talk about your system<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
  </div></section>
 </div>
-<div class="view area" id="export" data-title="Export systems | Forvanta" style="--abg:#04080b" hidden>
+<div class="view area" id="apps" data-title="Mobile apps | Forvanta" style="--abg:#04080b" hidden>
  <section class="ahero">
   <div class="wrap agrid">
    <div class="atext">
     <div class="status"><span><span class="dot"></span>Taking new projects</span><span>Replies within 5 hours</span></div>
-    <h1>Run your export business on one system.</h1>
-    <p class="lead">Look and work like a serious exporter from day one: a website buyers trust, and one system for enquiries, quotes, orders and shipments.</p>
-    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Export systems">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#export-work">See the work</a></div>
+    <h1>Your business, in your customers&#x27; pockets.</h1>
+    <p class="lead">Apps for Android and iPhone: for customers who order, book or collect points, and for staff who work on the road, in the warehouse or on the shop floor.</p>
+    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Mobile apps">Talk about an app<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#apps-work">See the work</a></div>
    </div>
-   <div class="aart"><svg class="art2" viewBox="0 0 560 460" role="img" aria-label="Illustration: a laptop showing an order and shipment tracker, with a branded snack pack and a shipping container">
-   <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1f17"/><stop offset="1" stop-color="#08130d"/></linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4dfa9c"/><stop offset="1" stop-color="#087a45"/></linearGradient>
-    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b6e8f"/><stop offset="1" stop-color="#2a4f69"/></linearGradient>
-   </defs>
-   <!-- container, far layer -->
-   <g class="cont"><g transform="translate(300 40)">
-    <rect width="240" height="110" rx="6" fill="url(#g3)" opacity=".75"/>
-    <g stroke="#1f3a4d" stroke-width="5" opacity=".7"><path d="M24 10v90M48 10v90M72 10v90M96 10v90M120 10v90M144 10v90M168 10v90M192 10v90M216 10v90"/></g>
-    <rect x="0" y="0" width="240" height="10" fill="#4f86aa" opacity=".8"/>
-    <text x="16" y="70" font-family="Inter Tight, sans-serif" font-size="15" fill="#cfe3f0" opacity=".85">EXPORT · CMB</text>
-   </g></g>
-   <!-- laptop -->
-   <g>
-    <rect x="20" y="100" width="420" height="270" rx="16" fill="#030604" stroke="#1d2d24"/>
-    <rect x="34" y="114" width="392" height="242" rx="8" fill="url(#g1)"/>
-    <circle cx="50" cy="128" r="4" fill="#35f58c"/><circle cx="64" cy="128" r="4" fill="#2c4136"/><circle cx="78" cy="128" r="4" fill="#2c4136"/>
-    <text x="50" y="164" font-family="Inter Tight, sans-serif" font-size="17" font-weight="600" fill="#e7f2e9">Orders &amp; shipments</text>
-    <rect x="306" y="148" width="104" height="24" rx="12" fill="#35f58c"/>
-    <text x="320" y="165" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#06140c">+ New quote</text>
-    <g font-family="Inter, sans-serif" font-size="12.5" fill="#aebbb0">
-     <rect x="50" y="186" width="360" height="38" rx="8" fill="#050907"/>
-     <text x="64" y="210">Buyer, Dubai</text><text x="190" y="210">1,200 kg</text>
-     <rect x="300" y="196" width="96" height="20" rx="10" fill="#1e3b2c"/><text x="318" y="210" fill="#7fd6a4">Shipped</text>
-     <rect x="50" y="232" width="360" height="38" rx="8" fill="#050907"/>
-     <text x="64" y="256">Buyer, Maldives</text><text x="190" y="256">800 kg</text>
-     <rect x="300" y="242" width="96" height="20" rx="10" fill="#3d2a17"/><text x="320" y="256" fill="#ffc58a">Packing</text>
-     <rect x="50" y="278" width="360" height="38" rx="8" fill="#050907"/>
-     <text x="64" y="302">Buyer, UK</text><text x="190" y="302">Enquiry</text>
-     <rect x="300" y="288" width="96" height="20" rx="10" fill="#1d2d24"/><text x="314" y="302" fill="#e7f2e9">Quote sent</text>
-    </g>
-    <path d="M0 370h460l-24 22H24z" fill="#0f1f17"/>
-    <path d="M0 370h460" stroke="#2c4136"/>
-   </g>
-   <!-- shadow -->
-   <ellipse cx="455" cy="426" rx="80" ry="12" fill="#000" opacity=".45"/>
-   <!-- snack pack, near layer -->
-   <g class="bob"><g transform="translate(395 205) rotate(6)">
-    <path d="M8 0h104l6 10-4 190c0 8-6 14-14 14H20c-8 0-14-6-14-14L2 10z" fill="url(#g2)"/>
-    <path d="M8 0h104l6 10H2z" fill="#8ef8bd"/>
-    <path d="M10 10h8v188c0 6-4 10-8 10z" fill="#fff" opacity=".18"/>
-    <circle cx="60" cy="78" r="34" fill="#06140c" opacity=".88"/>
-    <g transform="translate(40 58) scale(1)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#35f58c"/><path d="M3 13L20 30L36 13L20 38Z" fill="#35f58c" opacity=".64"/></g>
-    <text x="60" y="142" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="16" font-weight="600" fill="#06140c">Your brand</text>
-    <text x="60" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#06140c" opacity=".75">Net wt 200 g</text>
-   </g>
-  </g>
-  </svg></div>
+   <div class="aart"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: two phones, one showing an order screen for customers and one showing a delivery list for staff"><rect x="20" y="30" width="360" height="260" rx="14" fill="#0b1611" stroke="#1d2d24"/><g transform="translate(70 52)"><rect width="120" height="226" rx="18" fill="#06140c" stroke="#35f58c" stroke-width="2"/><rect x="44" y="8" width="32" height="6" rx="3" fill="#1d2d24"/><text x="14" y="42" font-family="Inter,sans-serif" font-size="11" fill="#8aa0ad">Your order</text><g fill="#13241b"><rect x="14" y="52" width="92" height="34" rx="6"/><rect x="14" y="92" width="92" height="34" rx="6"/><rect x="14" y="132" width="92" height="34" rx="6"/></g><g fill="#35f58c" opacity=".8"><rect x="22" y="60" width="18" height="18" rx="4"/><rect x="22" y="100" width="18" height="18" rx="4"/><rect x="22" y="140" width="18" height="18" rx="4"/></g><rect x="14" y="184" width="92" height="26" rx="13" fill="#35f58c"/><text x="60" y="201" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#06140c">Place order</text></g><g transform="translate(220 70)"><rect width="110" height="206" rx="18" fill="#06140c" stroke="#8aa0ad" stroke-width="2"/><rect x="39" y="8" width="32" height="6" rx="3" fill="#1d2d24"/><text x="12" y="40" font-family="Inter,sans-serif" font-size="11" fill="#8aa0ad">Deliveries today</text><g font-family="Inter,sans-serif" font-size="10" fill="#e7f2e9"><circle cx="20" cy="62" r="5" fill="#35f58c"/><text x="32" y="66">Kandy, 3</text><circle cx="20" cy="88" r="5" fill="#35f58c"/><text x="32" y="92">Galle, 1</text><circle cx="20" cy="114" r="5" fill="none" stroke="#8aa0ad"/><text x="32" y="118">Negombo, 5</text><circle cx="20" cy="140" r="5" fill="none" stroke="#8aa0ad"/><text x="32" y="144">Matara, 2</text></g><text x="55" y="184" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#8aa0ad">Works offline</text></g></svg></div>
   </div>
  </section>
- <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>A website for buyers abroad</h3><p>Products, quality, certifications and an enquiry form.</p></div><div><h3>Enquiry to quote</h3><p>Staff turn a buyer&#x27;s enquiry into a written quote.</p></div><div><h3>Order and shipment tracker</h3><p>Every order and its shipping date in one place.</p></div><div><h3>Product and price lists</h3><p>One place for products, specs and prices, by market.</p></div><div><h3>Buyer records</h3><p>Every buyer, their orders and their documents, together.</p></div><div><h3>Reports</h3><p>Sales by market, product and month, without a spreadsheet.</p></div></div></div></section>
- <section class="band" id="export-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
-    <article class="card stk" style="--i:0">
-     <div class="info"><div class="tags"><span class="tag">Snack exporter</span><span class="tag live">In progress</span></div><h3>Getting a snack exporter ready for overseas buyers</h3><p>A Sri Lankan snack and fritter exporter under new ownership wanted to look and work like a serious exporter from day one. We are building their buyer website and the system that takes each enquiry through to a quote, an order and a shipment.</p><ul><li>Buyer website</li><li>Enquiry to quote</li><li>Order and shipment tracker</li></ul></div>
-     <div class="dev"><div class="mon"><div class="scr"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: shipping routes from Sri Lanka to buyers abroad, and a container"><circle cx="200" cy="140" r="120" fill="#0b1611" stroke="#1d2d24"/><path d="M80 140h240M200 20c-50 60-50 180 0 240M200 20c50 60 50 180 0 240M98 80h204M98 200h204" stroke="#13241b" stroke-width="2" fill="none"/><path d="M232 176C200 120 150 90 112 92" stroke="#35f58c" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><path d="M232 176C230 140 220 120 196 110" stroke="#35f58c" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><path d="M232 176C270 150 300 140 318 136" stroke="#35f58c" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><circle cx="232" cy="176" r="8" fill="#35f58c"/><g font-family="Inter, sans-serif" font-size="12" fill="#e7f2e9"><circle cx="112" cy="92" r="5" fill="#e7f2e9"/><text x="96" y="80">UK</text><circle cx="196" cy="110" r="5" fill="#e7f2e9"/><text x="182" y="100">UAE</text><circle cx="318" cy="136" r="5" fill="#e7f2e9"/><text x="300" y="124">Asia</text><text x="244" y="196" fill="#35f58c">Sri Lanka</text></g><g transform="translate(70 240)"><rect width="260" height="70" rx="4" fill="#2f5f7f"/><g stroke="#24506b" stroke-width="4"><path d="M20 6v58M40 6v58M60 6v58M80 6v58M100 6v58M120 6v58M140 6v58M160 6v58M180 6v58M200 6v58M220 6v58M240 6v58"/></g><text x="130" y="42" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="16" font-weight="600" fill="#e7f2e9" opacity=".85">READY TO SHIP</text></g></svg></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Illustration</p></div>
-    </article>
-    <article class="card stk ph flip" style="--i:1">
-     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your export business could be here</h3><p>Spices, tea, coir, crafts, apparel or food: tell us where you sell today and where you want to sell next.</p><a class="btn" href="#contact" data-pick="Export systems">Talk about exporting</a></div>
+ <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>Customer apps</h3><p>Ordering, bookings and loyalty points, with your brand on the home screen.</p></div><div><h3>Staff apps</h3><p>Field sales, deliveries, stock counts and checklists.</p></div><div><h3>Android and iPhone</h3><p>One app that works on both, so you pay for one build.</p></div><div><h3>Linked to your system</h3><p>The app and your business software share the same data.</p></div><div><h3>Works offline</h3><p>Staff keep working with no signal, and it syncs later.</p></div><div><h3>Published for you</h3><p>We put it on Google Play and the App Store under your name.</p></div></div></div></section>
+ <section class="band" id="apps-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
+    <article class="card stk ph" style="--i:0">
+     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your app could be here</h3><p>Restaurants, salons, delivery teams, sales reps and service businesses: tell us who would use the app and what they need to do.</p><a class="btn" href="#contact" data-pick="Mobile apps">Talk about an app</a></div>
      <div class="dev"><div class="mon"><div class="scr"><div class="phs">Your project here</div></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Open slot</p></div>
     </article>
  </div></div></section>
- <section class="band"><div class="wrap"><div class="head"><h2>What overseas buyers check first</h2></div><ul class="checks"><li>A professional website and email address</li><li>Clear product details, photos and specifications</li><li>Quality standards and certifications</li><li>Fast, clear written quotes</li><li>Orders that ship when you said they would</li></ul></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>Do you need an app?</h2></div><div class="cols"><div><h3>A website may be enough</h3><p>If customers only visit now and then, a fast website is cheaper and works on every phone.</p></div><div><h3>An app makes sense when</h3><p>People use it often: ordering, booking, collecting points or checking their account.</p></div><div><h3>Staff apps pay off fast</h3><p>Your team uses them every day, often where the signal is weak.</p></div></div></div></section>
  
- <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps five"><li><span class="wk">Step 1</span><h3>Kick-off</h3><p>We confirm your products, markets and how your team works today.</p></li><li><span class="wk">Step 2</span><h3>Website</h3><p>Buyer website with products and an enquiry form.</p></li><li><span class="wk">Step 3</span><h3>System</h3><p>Enquiry to quote, orders and shipment tracking.</p></li><li><span class="wk">Step 4</span><h3>Test</h3><p>Your staff try it with real enquiries before launch.</p></li><li><span class="wk">Step 5</span><h3>Launch and support</h3><p>Training, go live, then ongoing care.</p></li></ol></div></section>
- <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Do you prepare shipping documents?</summary><p>Not at the moment. We focus on your website and systems, and can link to the tools you use for documents.</p></details><details><summary>Can the website be in other languages?</summary><p>Yes, as an add-on. Translation is quoted separately.</p></details><details><summary>Can staff use it from the warehouse?</summary><p>Yes. It works in a phone browser, with separate logins and roles for each person.</p></details></div></div></section>
- <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Export systems">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps"><li><span class="wk">Step 1</span><h3>Idea</h3><p>Who uses the app, what they do in it, and what it should not do.</p></li><li><span class="wk">Step 2</span><h3>Screens</h3><p>You see and tap through the screens before we build.</p></li><li><span class="wk">Step 3</span><h3>Build and test</h3><p>We build it and test it on real phones with real users.</p></li><li><span class="wk">Step 4</span><h3>Publish and support</h3><p>It goes on the stores in your name, then updates and fixes.</p></li></ol></div></section>
+ <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Will it work on both Android and iPhone?</summary><p>Yes. We build one app that runs on both, which keeps the cost down.</p></details><details><summary>Who owns the app store accounts?</summary><p>You do. Google and Apple charge their own developer fees, paid in your name, and we publish the app for you.</p></details><details><summary>Can the app use my existing system?</summary><p>Usually, yes. We check what your current system allows and link the app to it.</p></details></div></div></section>
+ <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Mobile apps">Talk about an app<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
  <section class="band nextband"><div class="wrap nextgrid">
   <a class="nextdoor" href="#care"><span>Next door</span><b>Care &amp; support</b></a>
-  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Export systems">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
+  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Mobile apps">Talk about an app<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
  </div></section>
 </div>
 <div class="view area" id="care" data-title="Care &amp; support | Forvanta" style="--abg:#06080a" hidden>
@@ -1026,7 +977,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
     <div><div><h3>Starter website</h3><p>A simple website of up to 5 pages, with a WhatsApp button and Google Map.</p></div><b><small>from</small> LKR 35,000</b></div>
    </div>
    <div class="talk">
-    <div><h3>Business software, export systems, care plans and bigger projects</h3><p>These depend on what you need, so we price them with you. Tell us about your business and we'll suggest an option that fits your budget.</p></div>
+    <div><h3>Business software, mobile apps, care plans and bigger projects</h3><p>These depend on what you need, so we price them with you. Tell us about your business and we'll suggest an option that fits your budget.</p></div>
     <a class="btn main arrow" href="#contact">Let&#x27;s talk<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
    </div>
    <p class="note">Domain and hosting are paid directly by you, in your name. We ask for a deposit before work starts and agree everything in writing first.</p>
@@ -1058,7 +1009,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
       <option>Not sure yet, I'd like advice</option>
       <option>Website</option>
       <option>Business software</option>
-      <option>Export systems</option>
+      <option>Mobile apps</option>
       <option>Care &amp; support</option>
      </select>
     </label>
@@ -1087,7 +1038,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <p class="lead">Tell us what you sell and what you'd like to change. We reply within 5 hours, Monday to Saturday, with honest advice.</p>
    <div class="cta"><a class="btn main arrow" href="#contact">Start a project<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="https://wa.me/94766537523" target="_blank" rel="noopener noreferrer">WhatsApp us</a><a class="btn" href="mailto:forvanta.solutions@gmail.com">Email us</a></div>
    <div class="fgrid">
-    <div><h3>Doors</h3><ul><li><a href="#websites">Websites</a></li><li><a href="#software">Business software</a></li><li><a href="#export">Export systems</a></li><li><a href="#care">Care &amp; support</a></li></ul></div>
+    <div><h3>Doors</h3><ul><li><a href="#websites">Websites</a></li><li><a href="#software">Business software</a></li><li><a href="#apps">Mobile apps</a></li><li><a href="#care">Care &amp; support</a></li></ul></div>
     <div><h3>Navigate</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">How a project goes</a></li><li><a href="#prices">Prices</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <div><h3>Contact</h3><ul><li><span class="dot"></span>Taking new projects</li><li><a href="https://wa.me/94766537523" target="_blank" rel="noopener noreferrer">+94 76 653 7523</a></li><li><a href="mailto:forvanta.solutions@gmail.com">forvanta.solutions@gmail.com</a></li><li>Sri Lanka time (GMT+5:30)</li><li>Now: <span id="clock2">--:--</span></li><li id="openNow"></li></ul></div>
    </div>
@@ -1112,7 +1063,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <div class="ttop"><span>Forvanta Solutions</span><span>No. 01</span></div>
    <div class="temb"><span class="ring"></span><svg width="64" height="64" viewBox="0 0 40 40" aria-hidden="true" style="color:var(--acc)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="currentColor"/><path d="M3 13L20 30L36 13L20 38Z" fill="currentColor" opacity=".64"/></svg></div>
    <h3>Engineering smarter businesses</h3>
-   <ul class="stats"><li><span>Websites</span><i style="--v:92"></i><b>92</b></li><li><span>Business software</span><i style="--v:88"></i><b>88</b></li><li><span>Export systems</span><i style="--v:84"></i><b>84</b></li><li><span>Care &amp; support</span><i style="--v:90"></i><b>90</b></li></ul>
+   <ul class="stats"><li><span>Websites</span><i style="--v:92"></i><b>92</b></li><li><span>Business software</span><i style="--v:88"></i><b>88</b></li><li><span>Mobile apps</span><i style="--v:84"></i><b>84</b></li><li><span>Care &amp; support</span><i style="--v:90"></i><b>90</b></li></ul>
    <dl class="tmeta"><div><dt>Based in</dt><dd>Sri Lanka</dd></div><div><dt>Works</dt><dd>On site or remotely</dd></div><div><dt>Replies</dt><dd>Within 5 hours</dd></div></dl>
   </div>
   <span class="shine" aria-hidden="true"></span><span class="burn" aria-hidden="true"></span>
@@ -1207,7 +1158,7 @@ else {
 }
 
 /* flip calendar of what we build */
-const WORDS = ["Websites", "Business software", "Online shops", "Export systems", "Care & support"];
+const WORDS = ["Websites", "Business software", "Mobile apps", "Online shops", "Care & support"];
 let wi = 0, calT = 0, turning = false;
 const cal = $("#cal"), calO = $("#calO"), calU = $("#calU"), calN = $("#calN");
 

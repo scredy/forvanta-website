@@ -5,10 +5,10 @@ One self-contained file, `index.html` (HTML, CSS and JavaScript together). Open 
 ## How the site is organised
 - **Home (`#home`)**: a counting preloader, a hero card with a flip calendar of what we build and an "ability card" button, then the wall of four doors (one per service), then "How a project goes" (a scroll timeline with a rolling step number) and our four promises.
 - **Contact (`#contact`)**: its own page with the enquiry form.
-- **One page per door**: `#websites`, `#software`, `#export`, `#care`. Each has what we build, work examples, a feature section, the steps, questions and a link to the next door. No prices appear on door pages.
+- **One page per door**: `#websites`, `#software`, `#apps`, `#care`. Each has what we build, work examples, a feature section, the steps, questions and a link to the next door. No prices appear on door pages.
 - **Prices (`#prices`)**: one "from" price (Starter website, LKR 35,000), then "Let's talk" for everything else.
 
-Each door is a dark green panelled wooden door with a brass nameplate and lever handle, and each is a room of the studio with its own detail: Websites is the shopfront (an "Open" sign), Business software is the back office (a keypad lock), Export systems is the shipping dock (a hazard-striped kick plate), and Care & support is the engine room (a vent with a blinking status light). Hovering one fades the others and shows what's behind it, with a "Click to enter" tag. Clicking it presses the handle, swings the door open into the light, and walks you through into its page. "Back to the doors" (top left) zooms back out and closes the door. Every page has its own link, and the browser's Back button works.
+Each door is a dark green panelled wooden door with a brass nameplate and lever handle, and each is a room of the studio with its own detail: Websites is the shopfront (an "Open" sign), Business software is the back office (a keypad lock), Mobile apps is the app studio (a phone that lights up), and Care & support is the engine room (a vent with a blinking status light). Hovering one fades the others and shows what's behind it, with a "Click to enter" tag. Clicking it presses the handle, swings the door open into the light, and walks you through into its page. "Back to the doors" (top left) zooms back out and closes the door. Every page has its own link, and the browser's Back button works.
 
 ## Before going live
 Edit the `CONFIG` block near the top of the script:
