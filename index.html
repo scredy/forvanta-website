@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>document.documentElement.classList.add("js")</script>
-<title>Forvanta Solutions | Websites, software and branding in Sri Lanka</title>
-<meta name="description" content="Forvanta Solutions builds websites, business software, branding, packaging and marketing for Sri Lankan businesses and exporters.">
+<title>Forvanta Solutions | Websites and business software in Sri Lanka</title>
+<meta name="description" content="Forvanta Solutions builds websites and business software for Sri Lankan businesses and exporters.">
 <link rel="canonical" href="https://forvanta.lk/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -14,8 +14,8 @@
 <meta name="theme-color" content="#050907">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Forvanta Solutions">
-<meta property="og:title" content="Forvanta Solutions | Websites, software and branding in Sri Lanka">
-<meta property="og:description" content="Forvanta Solutions builds websites, business software, branding, packaging and marketing for Sri Lankan businesses and exporters.">
+<meta property="og:title" content="Forvanta Solutions | Websites and business software in Sri Lanka">
+<meta property="og:description" content="Forvanta Solutions builds websites and business software for Sri Lankan businesses and exporters.">
 <meta property="og:url" content="https://forvanta.lk/">
 <meta property="og:image" content="https://forvanta.lk/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="en_LK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Forvanta Solutions">
-<meta name="twitter:description" content="Forvanta Solutions builds websites, business software, branding, packaging and marketing for Sri Lankan businesses and exporters.">
+<meta name="twitter:description" content="Forvanta Solutions builds websites and business software for Sri Lankan businesses and exporters.">
 <meta name="twitter:image" content="https://forvanta.lk/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -209,7 +209,7 @@ footer li{color:var(--mute)}
 /* ===== doors ===== */
 .doors{overflow:hidden;background:radial-gradient(60% 50% at 50% 60%,rgba(53,245,140,.07),transparent),var(--bg)}
 .hall{position:relative;margin-top:16px}
-.drow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,3vw,48px);align-items:end;position:relative;z-index:1;transform-origin:var(--ox,50%) var(--oy,60%);transition:transform 1s cubic-bezier(.7,0,.2,1),opacity .8s .2s}
+.drow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,3vw,48px);align-items:end;position:relative;z-index:1;transform-origin:var(--ox,50%) var(--oy,60%);transition:transform 1s cubic-bezier(.7,0,.2,1),opacity .8s .2s}
 .drow li{display:grid;justify-items:center;gap:16px;transition:opacity .5s}
 .sign{text-align:center;display:grid;gap:2px}
 .sign b{font:600 clamp(16px,1.6vw,20px)/1.2 "Familjen Grotesk",Inter,sans-serif}
@@ -234,8 +234,8 @@ footer li{color:var(--mute)}
 .hall.zoom .drow li:not(.open){opacity:0}
 .floor{position:relative;height:120px;margin-top:-18px;overflow:hidden;perspective:260px;perspective-origin:50% 0;-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
 .floor::after{content:"";position:absolute;left:-60%;right:-60%;top:0;height:500%;transform-origin:50% 0;transform:rotateX(72deg);background-image:linear-gradient(90deg,rgba(53,245,140,.22) 1px,transparent 1px),linear-gradient(rgba(53,245,140,.22) 1px,transparent 1px);background-size:56px 56px}
-@media(max-width:900px){.drow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}.floor{display:none}}
-@media(max-width:560px){.drow{grid-template-columns:repeat(2,minmax(0,1fr))}.dbtn{max-width:150px}.drow li:last-child{grid-column:1/-1}}
+@media(max-width:900px){.drow{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:40px}.floor{display:none}}
+@media(max-width:560px){.drow{grid-template-columns:repeat(2,minmax(0,1fr))}.dbtn{max-width:150px}}
 
 /* ===== motion ===== */
 .card:hover{transform:none}
@@ -648,6 +648,27 @@ html.dark .floor{background:linear-gradient(180deg,#1a2520 0 10px,#000 10px 11px
 .hall.focus .dinfo{opacity:1;transform:none}
 .dinfo h3{font-size:clamp(24px,2.4vw,34px);margin:0}
 .dinfo p{margin:6px 0 14px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.dinfo p{margin:0 0 6px}
+.dinfo em{display:block;font-style:normal;color:var(--mute);margin:6px 0 14px;font-size:15px}
+/* each door is a room of the Forvanta building */
+.motif{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none}
+.m-shop{top:36%;width:46%;height:0}
+.m-shop::before,.m-shop::after{content:"";position:absolute;top:0;width:1px;height:12px;background:#c9a24a}
+.m-shop::before{left:22%;transform:rotate(18deg);transform-origin:top}.m-shop::after{right:22%;transform:rotate(-18deg);transform-origin:top}
+.m-shop i{position:absolute;top:11px;left:0;right:0;font:700 clamp(7px,.7vw,10px)/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-style:normal;text-align:center;padding:5px 0;border-radius:3px;background:#f6efe0;color:#14563a;box-shadow:0 2px 3px rgba(0,0,0,.4);transform-origin:50% -11px;transition:transform .6s cubic-bezier(.3,1.6,.5,1)}
+.m-shop{transform-origin:50% 0}
+.dbtn:hover .m-shop i,.dbtn:focus-visible .m-shop i{transform:rotate(-7deg)}
+.m-office{top:58%;left:30%;display:grid;grid-template-columns:repeat(3,5px);gap:3px;padding:5px;border-radius:3px;background:linear-gradient(160deg,#e6c873,#a7802c);box-shadow:0 2px 3px rgba(0,0,0,.45)}
+.m-office i{width:5px;height:5px;border-radius:1px;background:#3b2a08;opacity:.75}
+.dbtn:hover .m-office i:nth-child(5),.dbtn:focus-visible .m-office i:nth-child(5){background:#35f58c;opacity:1;box-shadow:0 0 4px #35f58c}
+.m-dock{bottom:0;left:0;right:0;transform:none;height:13%}
+.m-dock i{position:absolute;inset:auto 0 0;height:42%;background:repeating-linear-gradient(-45deg,#e8b923 0 7px,#1a1a1a 7px 14px);box-shadow:inset 0 2px 0 rgba(0,0,0,.3)}
+.m-dock b{position:absolute;left:0;right:0;top:-6%;text-align:center;font:800 clamp(8px,.8vw,11px)/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.m-engine{top:62%;width:44%}
+.m-engine i{display:block;height:28px;border-radius:2px;background:repeating-linear-gradient(180deg,rgba(0,0,0,.55) 0 3px,rgba(255,255,255,.1) 3px 4px,transparent 4px 7px);box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)}
+.m-engine b{position:absolute;left:50%;top:-12px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#35f58c;box-shadow:0 0 6px #35f58c;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.m-engine b{animation:none}}
 .dinfo ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .dinfo li{display:flex;gap:10px;align-items:center;font-size:15px}
 .dinfo li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:var(--acc) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/12px no-repeat}
@@ -704,13 +725,13 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
   <button id="menuClose" class="pill" type="button" aria-label="Close menu"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>Close</button>
  </div>
  <div class="mwrap">
-  <ul><li><a class="big" href="#home"><i>01</i><span>Home</span><small>Back to the start</small></a></li><li><a class="big" href="#websites"><i>02</i><span>Websites</span><small>Sites that bring in customers</small></a></li><li><a class="big" href="#software"><i>03</i><span>Business software</span><small>Stock, sales and staff</small></a></li><li><a class="big" href="#brand"><i>04</i><span>Brand &amp; packaging</span><small>Look trusted on every shelf</small></a></li><li><a class="big" href="#marketing"><i>05</i><span>Marketing &amp; care</span><small>Stay seen, stay safe</small></a></li><li><a class="big" href="#export"><i>06</i><span>Export-ready</span><small>Everything for exporters</small></a></li><li><a class="big" href="#prices"><i>07</i><span>Prices</span><small>Where prices start</small></a></li><li><a class="big" href="#contact"><i>08</i><span>Contact</span><small>Start a project</small></a></li></ul>
+  <ul><li><a class="big" href="#home"><i>01</i><span>Home</span><small>Back to the start</small></a></li><li><a class="big" href="#websites"><i>02</i><span>Websites</span><small>Sites that bring in customers</small></a></li><li><a class="big" href="#software"><i>03</i><span>Business software</span><small>Stock, sales and staff</small></a></li><li><a class="big" href="#export"><i>04</i><span>Export systems</span><small>Software for exporters</small></a></li><li><a class="big" href="#care"><i>05</i><span>Care &amp; support</span><small>Keep it running</small></a></li><li><a class="big" href="#prices"><i>06</i><span>Prices</span><small>Where prices start</small></a></li><li><a class="big" href="#contact"><i>07</i><span>Contact</span><small>Start a project</small></a></li></ul>
   <p class="mfoot"><span class="dot"></span>Taking new projects. We reply within 5 hours, Monday to Saturday.</p>
  </div>
 </div>
 <main id="main">
 
-<div class="view" id="home" data-title="Forvanta Solutions | Websites, software and branding in Sri Lanka">
+<div class="view" id="home" data-title="Forvanta Solutions | Websites and business software in Sri Lanka">
 <section class="hhero">
  <div class="hcard">
   <div class="wrap hin">
@@ -719,11 +740,11 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <div class="hl2"><span class="grey">We build</span>
     <button class="cal" id="cal" type="button" aria-label="Next: what we build">
      <span class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-     <span class="pages"><span class="pg under" id="calU" aria-hidden="true">Business software</span><span class="pg over" id="calO"><span class="face" id="calF">Websites</span><span class="face back" aria-hidden="true"></span></span><span class="sz">Websites</span><span class="sz">Business software</span><span class="sz">Brands &amp; packaging</span><span class="sz">Marketing</span><span class="sz">Export systems</span></span>
+     <span class="pages"><span class="pg under" id="calU" aria-hidden="true">Business software</span><span class="pg over" id="calO"><span class="face" id="calF">Websites</span><span class="face back" aria-hidden="true"></span></span><span class="sz">Websites</span><span class="sz">Business software</span><span class="sz">Online shops</span><span class="sz">Export systems</span><span class="sz">Care &amp; support</span></span>
      <span class="calc" aria-hidden="true"><b id="calN">01</b> / 05</span>
     </button>
    </div>
-   <p class="lead">Websites, business software, brands and marketing for Sri Lankan businesses and exporters. Each kind of work has its own door below.</p>
+   <p class="lead">Websites and business software for Sri Lankan businesses and exporters. Each kind of work has its own door below.</p>
    <div class="cta"><a class="btn main arrow" href="#contact">Start a project<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">Open the doors</a><button class="btn ghost" id="cardBtn" type="button"><span class="spark" aria-hidden="true"></span>Our ability card</button></div>
   </div>
   <div class="mark" id="mark" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc)" stop-opacity=".15"/></linearGradient></defs><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="url(#mg)"/><path d="M3 13L20 30L36 13L20 38Z" fill="url(#mg)" opacity=".64"/></svg></div>
@@ -739,29 +760,24 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
   <div class="wall">
    <div class="hall" id="hall">
     <ul class="drow">
-    <li data-area="websites" data-info="{&quot;name&quot;: &quot;Websites&quot;, &quot;sub&quot;: &quot;Sites that bring in customers&quot;, &quot;items&quot;: [&quot;Business websites&quot;, &quot;Product catalogues&quot;, &quot;Sites for overseas buyers&quot;, &quot;Booking websites&quot;, &quot;Online shops&quot;]}" style="--wood:#14563a;--glow:#eafff2">
+    <li data-area="websites" data-info="{&quot;name&quot;: &quot;Websites&quot;, &quot;sub&quot;: &quot;The shopfront&quot;, &quot;idea&quot;: &quot;Where customers find you, day or night.&quot;, &quot;items&quot;: [&quot;Business websites&quot;, &quot;Product catalogues&quot;, &quot;Sites for overseas buyers&quot;, &quot;Booking websites&quot;, &quot;Online shops&quot;]}" style="--wood:#14563a;--glow:#fff4dc">
      <a class="dbtn" href="#websites" data-area="websites" aria-label="Open the Websites door">
-      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Websites</b></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
+      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Websites</b></span><span class="motif m-shop"><i>Open</i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
-    <li data-area="software" data-info="{&quot;name&quot;: &quot;Business software&quot;, &quot;sub&quot;: &quot;Stock, sales and staff&quot;, &quot;items&quot;: [&quot;Stock and inventory&quot;, &quot;Point of sale&quot;, &quot;Orders, quotes and invoices&quot;, &quot;Customer records&quot;, &quot;HR and payroll&quot;]}" style="--wood:#0f4a39;--glow:#e8f4ff">
+    <li data-area="software" data-info="{&quot;name&quot;: &quot;Business software&quot;, &quot;sub&quot;: &quot;The back office&quot;, &quot;idea&quot;: &quot;Where the daily work gets done.&quot;, &quot;items&quot;: [&quot;Stock and inventory&quot;, &quot;Point of sale&quot;, &quot;Orders, quotes and invoices&quot;, &quot;Customer records&quot;, &quot;HR and payroll&quot;]}" style="--wood:#0f4a39;--glow:#e8f2ff">
      <a class="dbtn" href="#software" data-area="software" aria-label="Open the Business software door">
-      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Business<br>software</b></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
+      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Business<br>software</b></span><span class="motif m-office"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
-    <li data-area="brand" data-info="{&quot;name&quot;: &quot;Brand &amp; packaging&quot;, &quot;sub&quot;: &quot;Look trusted on every shelf&quot;, &quot;items&quot;: [&quot;Logo&quot;, &quot;Colours and fonts&quot;, &quot;Business cards and letterheads&quot;, &quot;Social media images&quot;, &quot;Brand guide&quot;]}" style="--wood:#1b5e3b;--glow:#f4ffe6">
-     <a class="dbtn" href="#brand" data-area="brand" aria-label="Open the Brand and packaging door">
-      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Brand &amp;<br>packaging</b></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
+    <li data-area="export" data-info="{&quot;name&quot;: &quot;Export systems&quot;, &quot;sub&quot;: &quot;The shipping dock&quot;, &quot;idea&quot;: &quot;Where orders leave for the world.&quot;, &quot;items&quot;: [&quot;A website for buyers abroad&quot;, &quot;Enquiry to quote&quot;, &quot;Order and shipment tracker&quot;, &quot;Product and price lists&quot;, &quot;Buyer records&quot;]}" style="--wood:#0e4a42;--glow:#e3fbff">
+     <a class="dbtn" href="#export" data-area="export" aria-label="Open the Export systems door">
+      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Export<br>systems</b></span><span class="motif m-dock"><b>Dock 03</b><i></i></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
-    <li data-area="marketing" data-info="{&quot;name&quot;: &quot;Marketing &amp; care&quot;, &quot;sub&quot;: &quot;Stay seen, stay safe&quot;, &quot;items&quot;: [&quot;Posts and stories&quot;, &quot;Short videos&quot;, &quot;Replies&quot;, &quot;Ads&quot;, &quot;Website care&quot;]}" style="--wood:#174f33;--glow:#fff3e6">
-     <a class="dbtn" href="#marketing" data-area="marketing" aria-label="Open the Marketing and care door">
-      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Marketing<br>&amp; care</b></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
-     </a>
-    </li>
-    <li data-area="export" data-info="{&quot;name&quot;: &quot;Export-ready&quot;, &quot;sub&quot;: &quot;Everything for exporters&quot;, &quot;items&quot;: [&quot;A website for buyers abroad&quot;, &quot;Enquiry to quote&quot;, &quot;Order and shipment tracker&quot;, &quot;Brand kit&quot;, &quot;Export packaging&quot;]}" style="--wood:#0e4a42;--glow:#e6fffb">
-     <a class="dbtn" href="#export" data-area="export" aria-label="Open the Export-ready door">
-      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Export-ready</b></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
+    <li data-area="care" data-info="{&quot;name&quot;: &quot;Care &amp; support&quot;, &quot;sub&quot;: &quot;The engine room&quot;, &quot;idea&quot;: &quot;Where everything is kept running.&quot;, &quot;items&quot;: [&quot;Hosting&quot;, &quot;Updates and security fixes&quot;, &quot;Daily backups&quot;, &quot;Uptime alerts&quot;, &quot;Small changes&quot;]}" style="--wood:#174f33;--glow:#e6ffe9">
+     <a class="dbtn" href="#care" data-area="care" aria-label="Open the Care and support door">
+      <span class="frame"><span class="light"></span><span class="leaf wood"><span class="grain"></span><span class="plate"><b>Care &amp;<br>support</b></span><span class="motif m-engine"><i></i><b></b></span><span class="lever"><i></i></span><span class="esc"></span></span></span>
      </a>
     </li>
     </ul>
@@ -881,80 +897,18 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
  <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Can you work with software we already use?</summary><p>Often, yes. We first check what your current tools allow and tell you honestly if moving to something new would be simpler.</p></details><details><summary>Will my staff manage to use it?</summary><p>We design around the people who will use it, train them, and leave a short guide.</p></details><details><summary>What if our business grows?</summary><p>We plan for change, so new features and users can be added later.</p></details></div></div></section>
  <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Business software">Talk about your system<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
  <section class="band nextband"><div class="wrap nextgrid">
-  <a class="nextdoor" href="#brand"><span>Next door</span><b>Brand &amp; packaging</b></a>
+  <a class="nextdoor" href="#export"><span>Next door</span><b>Export systems</b></a>
   <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Business software">Talk about your system<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
  </div></section>
 </div>
-<div class="view area" id="brand" data-title="Brand &amp; packaging | Forvanta" style="--abg:#050a07" hidden>
+<div class="view area" id="export" data-title="Export systems | Forvanta" style="--abg:#04080b" hidden>
  <section class="ahero">
   <div class="wrap agrid">
    <div class="atext">
     <div class="status"><span><span class="dot"></span>Taking new projects</span><span>Replies within 5 hours</span></div>
-    <h1>A brand people remember, on every shelf.</h1>
-    <p class="lead">A logo, colours and fonts used the same way everywhere, from your shop sign to Instagram, then packaging that is ready to print.</p>
-    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Brand &amp; packaging">Start your brand<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#brand-work">See the work</a></div>
-   </div>
-   <div class="aart"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: a logo card, colour swatches and a printed snack pack"><rect x="20" y="30" width="220" height="140" rx="12" fill="#e7f2e9"/><g transform="translate(46 64) scale(1.8)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#087a45"/><path d="M3 13L20 30L36 13L20 38Z" fill="#087a45" opacity=".64"/></g><rect x="130" y="80" width="86" height="12" rx="4" fill="#06140c"/><rect x="130" y="100" width="60" height="8" rx="4" fill="#aebbb0"/><g><rect x="20" y="190" width="48" height="48" rx="8" fill="#06140c" stroke="#2c4136"/><rect x="78" y="190" width="48" height="48" rx="8" fill="#087a45"/><rect x="136" y="190" width="48" height="48" rx="8" fill="#35f58c"/><rect x="194" y="190" width="48" height="48" rx="8" fill="#ffc58a"/></g><rect x="20" y="256" width="222" height="10" rx="5" fill="#13241b"/><rect x="20" y="274" width="160" height="10" rx="5" fill="#13241b"/><g transform="translate(270 60) rotate(5)"><path d="M8 0h96l6 10-4 200c0 8-6 14-14 14H20c-8 0-14-6-14-14L2 10z" fill="#35f58c"/><path d="M8 0h96l6 10H2z" fill="#8ef8bd"/><circle cx="56" cy="80" r="30" fill="#06140c"/><g transform="translate(37 62)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#35f58c"/><path d="M3 13L20 30L36 13L20 38Z" fill="#35f58c" opacity=".64"/></g><text x="56" y="140" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="15" font-weight="600" fill="#06140c">Your brand</text><text x="56" y="158" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#06140c">Net wt 200 g</text></g></svg></div>
-  </div>
- </section>
- <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>Logo</h3><p>Two ideas to choose from, then three rounds of changes.</p></div><div><h3>Colours and fonts</h3><p>A set you use everywhere, so everything looks like you.</p></div><div><h3>Business cards and letterheads</h3><p>Ready to print or to use in your emails.</p></div><div><h3>Social media images</h3><p>Profile pictures and covers that match the brand.</p></div><div><h3>Brand guide</h3><p>One page that shows anyone how to use your brand.</p></div><div><h3>Packs and labels</h3><p>Front and back designs, print-ready files and a 3D mock-up.</p></div></div></div></section>
- <section class="band" id="brand-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
-    <article class="card stk" style="--i:0">
-     <div class="info"><div class="tags"><span class="tag">Export business</span><span class="tag live">In progress</span></div><h3>A new brand and packs for three snack products</h3><p>A logo and brand kit for a snack exporter under new ownership, then front and back pack designs for three products, made for overseas shelves.</p><ul><li>Brand kit</li><li>3 pack designs</li><li>Print-ready files</li></ul></div>
-     <div class="dev"><div class="mon"><div class="scr"><svg viewBox="0 0 420 262" role="img" aria-label="Sketch of three snack packs in one brand style"><rect width="420" height="262" fill="#050907"/><g transform="translate(30 36)"><path d="M6 0h96l6 9-4 176c0 7-5 12-12 12H16c-7 0-12-5-12-12L0 9z" fill="#35f58c"/><path d="M6 0h96l6 9H0z" fill="#e7f2e9" opacity=".5"/><circle cx="54" cy="70" r="26" fill="#06140c"/><g transform="translate(38 54) scale(.82)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#35f58c"/><path d="M3 13L20 30L36 13L20 38Z" fill="#35f58c" opacity=".64"/></g><rect x="24" y="118" width="60" height="9" rx="4" fill="#06140c"/><rect x="34" y="134" width="40" height="6" rx="3" fill="#06140c" opacity=".6"/></g><g transform="translate(156 36)"><path d="M6 0h96l6 9-4 176c0 7-5 12-12 12H16c-7 0-12-5-12-12L0 9z" fill="#ffc58a"/><path d="M6 0h96l6 9H0z" fill="#e7f2e9" opacity=".5"/><circle cx="54" cy="70" r="26" fill="#06140c"/><g transform="translate(38 54) scale(.82)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#ffc58a"/><path d="M3 13L20 30L36 13L20 38Z" fill="#ffc58a" opacity=".64"/></g><rect x="24" y="118" width="60" height="9" rx="4" fill="#06140c"/><rect x="34" y="134" width="40" height="6" rx="3" fill="#06140c" opacity=".6"/></g><g transform="translate(282 36)"><path d="M6 0h96l6 9-4 176c0 7-5 12-12 12H16c-7 0-12-5-12-12L0 9z" fill="#8ef8bd"/><path d="M6 0h96l6 9H0z" fill="#e7f2e9" opacity=".5"/><circle cx="54" cy="70" r="26" fill="#06140c"/><g transform="translate(38 54) scale(.82)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#8ef8bd"/><path d="M3 13L20 30L36 13L20 38Z" fill="#8ef8bd" opacity=".64"/></g><rect x="24" y="118" width="60" height="9" rx="4" fill="#06140c"/><rect x="34" y="134" width="40" height="6" rx="3" fill="#06140c" opacity=".6"/></g><text x="210" y="252" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#aebbb0">Sketch, not the final designs</text></svg></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Sketch, not the final designs</p></div>
-    </article>
-    <article class="card stk ph flip" style="--i:1">
-     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your logo or packaging could be here</h3><p>New businesses, rebrands and products heading to shop shelves: show us what you have and we&#x27;ll start from there.</p><a class="btn" href="#contact" data-pick="Brand &amp; packaging">Talk about your brand</a></div>
-     <div class="dev"><div class="mon"><div class="scr"><div class="phs">Your project here</div></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Open slot</p></div>
-    </article>
- </div></div></section>
- <section class="band"><div class="wrap"><div class="head"><h2>Made for real shelves</h2></div><ul class="checks"><li>Label layouts with ingredients, weight, nutrition and barcodes</li><li>Space for importer details and other languages</li><li>Print-ready files your printer can use straight away</li><li>3D mock-ups to show buyers before you print</li><li>We lay out the label text you give us; checking each country&#x27;s labelling rules stays with you</li></ul></div></section>
- 
- <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps"><li><span class="wk">Step 1</span><h3>Brief</h3><p>We learn what you sell, who buys it and what you like.</p></li><li><span class="wk">Step 2</span><h3>Ideas</h3><p>You get two logo ideas to choose from.</p></li><li><span class="wk">Step 3</span><h3>Refine</h3><p>Up to three rounds of changes until it feels right.</p></li><li><span class="wk">Step 4</span><h3>Hand over</h3><p>Final files, brand guide and print-ready packs.</p></li></ol></div></section>
- <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Do you print the packaging?</summary><p>No. We prepare print-ready files and can talk to your printer for you. Printing is paid to the printer directly.</p></details><details><summary>Can you refresh my existing logo?</summary><p>Yes. We can tidy up what you have rather than start from scratch.</p></details><details><summary>Can you design for more products later?</summary><p>Yes. Once the brand is set, new packs are quick to add.</p></details></div></div></section>
- <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Brand &amp; packaging">Start your brand<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
- <section class="band nextband"><div class="wrap nextgrid">
-  <a class="nextdoor" href="#marketing"><span>Next door</span><b>Marketing &amp; care</b></a>
-  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Brand &amp; packaging">Start your brand<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
- </div></section>
-</div>
-<div class="view area" id="marketing" data-title="Marketing &amp; care | Forvanta" style="--abg:#06080a" hidden>
- <section class="ahero">
-  <div class="wrap agrid">
-   <div class="atext">
-    <div class="status"><span><span class="dot"></span>Taking new projects</span><span>Replies within 5 hours</span></div>
-    <h1>Stay seen and stay safe, every month.</h1>
-    <p class="lead">Regular posts and ads that keep customers coming back, and care for your website so it stays fast, secure and up to date.</p>
-    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Marketing &amp; care">Talk about marketing<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#marketing-work">See the work</a></div>
-   </div>
-   <div class="aart"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: a social media post on a phone, a posting calendar and a rising chart"><rect x="200" y="20" width="190" height="130" rx="12" fill="#0b1611" stroke="#1d2d24"/><g fill="#13241b"><rect x="214" y="56" width="20" height="18" rx="3"/><rect x="238" y="56" width="20" height="18" rx="3"/><rect x="262" y="56" width="20" height="18" rx="3"/><rect x="286" y="56" width="20" height="18" rx="3"/><rect x="310" y="56" width="20" height="18" rx="3"/><rect x="334" y="56" width="20" height="18" rx="3"/><rect x="358" y="56" width="20" height="18" rx="3"/><rect x="214" y="80" width="20" height="18" rx="3"/><rect x="238" y="80" width="20" height="18" rx="3"/><rect x="262" y="80" width="20" height="18" rx="3"/><rect x="286" y="80" width="20" height="18" rx="3"/><rect x="310" y="80" width="20" height="18" rx="3"/><rect x="334" y="80" width="20" height="18" rx="3"/><rect x="358" y="80" width="20" height="18" rx="3"/><rect x="214" y="104" width="20" height="18" rx="3"/><rect x="238" y="104" width="20" height="18" rx="3"/><rect x="262" y="104" width="20" height="18" rx="3"/><rect x="286" y="104" width="20" height="18" rx="3"/><rect x="310" y="104" width="20" height="18" rx="3"/><rect x="334" y="104" width="20" height="18" rx="3"/><rect x="358" y="104" width="20" height="18" rx="3"/></g><g fill="#35f58c"><circle cx="224" cy="65" r="4"/><circle cx="272" cy="65" r="4"/><circle cx="320" cy="89" r="4"/><circle cx="248" cy="113" r="4"/><circle cx="344" cy="113" r="4"/><circle cx="368" cy="65" r="4"/></g><text x="214" y="42" font-family="Inter, sans-serif" font-size="12" fill="#aebbb0">Posting plan</text><rect x="200" y="168" width="190" height="130" rx="12" fill="#0b1611" stroke="#1d2d24"/><path d="M216 276L256 250L290 258L330 220L372 192" stroke="#35f58c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="372" cy="192" r="5" fill="#35f58c"/><text x="216" y="192" font-family="Inter, sans-serif" font-size="12" fill="#aebbb0">Enquiries</text><rect x="20" y="20" width="160" height="290" rx="22" fill="#030604" stroke="#2c4136" stroke-width="2"/><circle cx="44" cy="52" r="10" fill="#35f58c"/><rect x="60" y="46" width="70" height="8" rx="4" fill="#2c4136"/><rect x="32" y="74" width="136" height="136" rx="8" fill="#13241b"/><g transform="translate(78 120) scale(1.1)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="#35f58c"/><path d="M3 13L20 30L36 13L20 38Z" fill="#35f58c" opacity=".64"/></g><path d="M40 232c0-6 8-9 12-3 4-6 12-3 12 3 0 7-12 13-12 13s-12-6-12-13z" fill="#ff8a8a"/><text x="72" y="240" font-family="Inter, sans-serif" font-size="12" fill="#e7f2e9">248</text><rect x="32" y="258" width="120" height="8" rx="4" fill="#2c4136"/><rect x="32" y="274" width="90" height="8" rx="4" fill="#1d2d24"/><text x="100" y="304" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#aebbb0">Sample post</text></svg></div>
-  </div>
- </section>
- <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>Posts and stories</h3><p>A monthly plan, written and designed for your brand.</p></div><div><h3>Short videos</h3><p>Simple videos that show your products and people.</p></div><div><h3>Replies</h3><p>We answer comments and messages so no customer is ignored.</p></div><div><h3>Ads</h3><p>Facebook, Instagram and Google ads, set up and watched.</p></div><div><h3>Website care</h3><p>Hosting, updates, backups and alerts if the site goes down.</p></div><div><h3>Monthly report</h3><p>What worked, what didn&#x27;t, and what we&#x27;ll do next.</p></div></div></div></section>
- <section class="band" id="marketing-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
-    <article class="card stk ph" style="--i:0">
-     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your monthly marketing could be here</h3><p>Tell us where your customers spend time online and what you want more of: calls, visits, orders or enquiries.</p><a class="btn" href="#contact" data-pick="Marketing &amp; care">Talk about marketing</a></div>
-     <div class="dev"><div class="mon"><div class="scr"><div class="phs">Your project here</div></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Open slot</p></div>
-    </article>
- </div></div></section>
- <section class="band"><div class="wrap"><div class="head"><h2>A month with us</h2></div><div class="cols"><div><h3>Start of the month</h3><p>We agree goals and plan the posts and ads.</p></div><div><h3>During the month</h3><p>We post, reply to messages and adjust the ads.</p></div><div><h3>End of the month</h3><p>You get a short report and a call about what&#x27;s next.</p></div></div></div></section>
- 
- <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps"><li><span class="wk">Step 1</span><h3>Goals</h3><p>What you want more of, and from whom.</p></li><li><span class="wk">Step 2</span><h3>Plan</h3><p>A posting plan and ad budget you approve.</p></li><li><span class="wk">Step 3</span><h3>Run</h3><p>Posts, replies and ads, every week.</p></li><li><span class="wk">Step 4</span><h3>Report and improve</h3><p>Monthly numbers and changes for next month.</p></li></ol></div></section>
- <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>How soon will I see results?</summary><p>Give it at least three months. Marketing builds up over time, and we report honestly each month.</p></details><details><summary>Who pays for the ads?</summary><p>You pay Facebook or Google directly, so you always see where the money goes.</p></details><details><summary>What if my website goes down?</summary><p>Care plans include alerts, so we usually know before you do and fix it.</p></details></div></div></section>
- <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Marketing &amp; care">Talk about marketing<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
- <section class="band nextband"><div class="wrap nextgrid">
-  <a class="nextdoor" href="#export"><span>Next door</span><b>Export-ready</b></a>
-  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Marketing &amp; care">Talk about marketing<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
- </div></section>
-</div>
-<div class="view area" id="export" data-title="Export-ready | Forvanta" style="--abg:#04080b" hidden>
- <section class="ahero">
-  <div class="wrap agrid">
-   <div class="atext">
-    <div class="status"><span><span class="dot"></span>Taking new projects</span><span>Replies within 5 hours</span></div>
-    <h1>Everything an exporter needs, from one team.</h1>
-    <p class="lead">Look and work like a serious exporter from day one: a website buyers trust, a system for enquiries and shipments, packaging for foreign shelves and marketing that finds new buyers.</p>
-    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Export-ready">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#export-work">See the work</a></div>
+    <h1>Run your export business on one system.</h1>
+    <p class="lead">Look and work like a serious exporter from day one: a website buyers trust, and one system for enquiries, quotes, orders and shipments.</p>
+    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Export systems">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#export-work">See the work</a></div>
    </div>
    <div class="aart"><svg class="art2" viewBox="0 0 560 460" role="img" aria-label="Illustration: a laptop showing an order and shipment tracker, with a branded snack pack and a shipping container">
    <defs>
@@ -1007,25 +961,54 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
   </svg></div>
   </div>
  </section>
- <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>A website for buyers abroad</h3><p>Products, quality, certifications and an enquiry form.</p></div><div><h3>Enquiry to quote</h3><p>Staff turn a buyer&#x27;s enquiry into a written quote.</p></div><div><h3>Order and shipment tracker</h3><p>Every order and its shipping date in one place.</p></div><div><h3>Brand kit</h3><p>A look that feels established from the first email.</p></div><div><h3>Export packaging</h3><p>Pack and label designs for overseas shelves.</p></div><div><h3>Finding buyers</h3><p>Monthly marketing and ads aimed at new markets.</p></div></div></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>A website for buyers abroad</h3><p>Products, quality, certifications and an enquiry form.</p></div><div><h3>Enquiry to quote</h3><p>Staff turn a buyer&#x27;s enquiry into a written quote.</p></div><div><h3>Order and shipment tracker</h3><p>Every order and its shipping date in one place.</p></div><div><h3>Product and price lists</h3><p>One place for products, specs and prices, by market.</p></div><div><h3>Buyer records</h3><p>Every buyer, their orders and their documents, together.</p></div><div><h3>Reports</h3><p>Sales by market, product and month, without a spreadsheet.</p></div></div></div></section>
  <section class="band" id="export-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
     <article class="card stk" style="--i:0">
-     <div class="info"><div class="tags"><span class="tag">Snack exporter</span><span class="tag live">In progress</span></div><h3>Getting a snack exporter ready for overseas buyers</h3><p>A Sri Lankan snack and fritter exporter under new ownership wanted to look and work like a serious exporter from day one. We are building their website, quote and order system, brand, packaging for three products and monthly marketing as one team.</p><ul><li>Website</li><li>Quote and order tracker</li><li>Brand kit</li><li>3 pack designs</li><li>Marketing</li></ul></div>
+     <div class="info"><div class="tags"><span class="tag">Snack exporter</span><span class="tag live">In progress</span></div><h3>Getting a snack exporter ready for overseas buyers</h3><p>A Sri Lankan snack and fritter exporter under new ownership wanted to look and work like a serious exporter from day one. We are building their buyer website and the system that takes each enquiry through to a quote, an order and a shipment.</p><ul><li>Buyer website</li><li>Enquiry to quote</li><li>Order and shipment tracker</li></ul></div>
      <div class="dev"><div class="mon"><div class="scr"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: shipping routes from Sri Lanka to buyers abroad, and a container"><circle cx="200" cy="140" r="120" fill="#0b1611" stroke="#1d2d24"/><path d="M80 140h240M200 20c-50 60-50 180 0 240M200 20c50 60 50 180 0 240M98 80h204M98 200h204" stroke="#13241b" stroke-width="2" fill="none"/><path d="M232 176C200 120 150 90 112 92" stroke="#35f58c" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><path d="M232 176C230 140 220 120 196 110" stroke="#35f58c" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><path d="M232 176C270 150 300 140 318 136" stroke="#35f58c" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><circle cx="232" cy="176" r="8" fill="#35f58c"/><g font-family="Inter, sans-serif" font-size="12" fill="#e7f2e9"><circle cx="112" cy="92" r="5" fill="#e7f2e9"/><text x="96" y="80">UK</text><circle cx="196" cy="110" r="5" fill="#e7f2e9"/><text x="182" y="100">UAE</text><circle cx="318" cy="136" r="5" fill="#e7f2e9"/><text x="300" y="124">Asia</text><text x="244" y="196" fill="#35f58c">Sri Lanka</text></g><g transform="translate(70 240)"><rect width="260" height="70" rx="4" fill="#2f5f7f"/><g stroke="#24506b" stroke-width="4"><path d="M20 6v58M40 6v58M60 6v58M80 6v58M100 6v58M120 6v58M140 6v58M160 6v58M180 6v58M200 6v58M220 6v58M240 6v58"/></g><text x="130" y="42" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="16" font-weight="600" fill="#e7f2e9" opacity=".85">READY TO SHIP</text></g></svg></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Illustration</p></div>
     </article>
     <article class="card stk ph flip" style="--i:1">
-     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your export business could be here</h3><p>Spices, tea, coir, crafts, apparel or food: tell us where you sell today and where you want to sell next.</p><a class="btn" href="#contact" data-pick="Export-ready">Talk about exporting</a></div>
+     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your export business could be here</h3><p>Spices, tea, coir, crafts, apparel or food: tell us where you sell today and where you want to sell next.</p><a class="btn" href="#contact" data-pick="Export systems">Talk about exporting</a></div>
      <div class="dev"><div class="mon"><div class="scr"><div class="phs">Your project here</div></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Open slot</p></div>
     </article>
  </div></div></section>
- <section class="band"><div class="wrap"><div class="head"><h2>What overseas buyers check first</h2></div><ul class="checks"><li>A professional website and email address</li><li>Clear product details, photos and specifications</li><li>Quality standards and certifications</li><li>Fast, clear written quotes</li><li>Packaging that is ready for their shelves</li></ul></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>What overseas buyers check first</h2></div><ul class="checks"><li>A professional website and email address</li><li>Clear product details, photos and specifications</li><li>Quality standards and certifications</li><li>Fast, clear written quotes</li><li>Orders that ship when you said they would</li></ul></div></section>
  
- <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps five"><li><span class="wk">Step 1</span><h3>Kick-off</h3><p>We confirm your products, markets, screens and label content.</p></li><li><span class="wk">Step 2</span><h3>Brand</h3><p>Logo ideas, changes and the final brand guide.</p></li><li><span class="wk">Step 3</span><h3>Packaging</h3><p>Pack designs using the approved brand.</p></li><li><span class="wk">Step 4</span><h3>Website and system</h3><p>Buyer website, enquiry to quote, and order tracking.</p></li><li><span class="wk">Step 5</span><h3>Launch and marketing</h3><p>Training, go live, then monthly marketing.</p></li></ol></div></section>
- <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Do you prepare shipping documents?</summary><p>Not at the moment. We focus on your website, systems, brand and marketing, and can link to the tools you use for documents.</p></details><details><summary>Can the website be in other languages?</summary><p>Yes, as an add-on. Translation is quoted separately.</p></details><details><summary>Do you check label rules for each country?</summary><p>No. We lay out the text you give us. Food label rules and certifications stay with you or your consultant.</p></details></div></div></section>
- <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Export-ready">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps five"><li><span class="wk">Step 1</span><h3>Kick-off</h3><p>We confirm your products, markets and how your team works today.</p></li><li><span class="wk">Step 2</span><h3>Website</h3><p>Buyer website with products and an enquiry form.</p></li><li><span class="wk">Step 3</span><h3>System</h3><p>Enquiry to quote, orders and shipment tracking.</p></li><li><span class="wk">Step 4</span><h3>Test</h3><p>Your staff try it with real enquiries before launch.</p></li><li><span class="wk">Step 5</span><h3>Launch and support</h3><p>Training, go live, then ongoing care.</p></li></ol></div></section>
+ <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Do you prepare shipping documents?</summary><p>Not at the moment. We focus on your website and systems, and can link to the tools you use for documents.</p></details><details><summary>Can the website be in other languages?</summary><p>Yes, as an add-on. Translation is quoted separately.</p></details><details><summary>Can staff use it from the warehouse?</summary><p>Yes. It works in a phone browser, with separate logins and roles for each person.</p></details></div></div></section>
+ <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Export systems">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
+ <section class="band nextband"><div class="wrap nextgrid">
+  <a class="nextdoor" href="#care"><span>Next door</span><b>Care &amp; support</b></a>
+  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Export systems">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
+ </div></section>
+</div>
+<div class="view area" id="care" data-title="Care &amp; support | Forvanta" style="--abg:#06080a" hidden>
+ <section class="ahero">
+  <div class="wrap agrid">
+   <div class="atext">
+    <div class="status"><span><span class="dot"></span>Taking new projects</span><span>Replies within 5 hours</span></div>
+    <h1>Software that keeps running after launch.</h1>
+    <p class="lead">Hosting, updates, backups and quick fixes for your website and business software, so it stays fast, secure and up to date.</p>
+    <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Care &amp; support">Talk about care<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#care-work">See the work</a></div>
+   </div>
+   <div class="aart"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration: a shield with a tick beside an uptime chart and a backup list"><rect x="20" y="30" width="360" height="260" rx="14" fill="#0b1611" stroke="#1d2d24"/><path d="M110 70l60 22v52c0 40-28 66-60 80-32-14-60-40-60-80V92z" fill="#0e2a1b" stroke="#35f58c" stroke-width="3"/><path d="M84 146l18 18 36-40" fill="none" stroke="#35f58c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="210" y="78" font-family="Inter,sans-serif" font-size="13" fill="#8aa0ad">Uptime, last 30 days</text><g fill="#35f58c"><rect x="210" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="221" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="232" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="243" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="254" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="265" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="276" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="287" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="298" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="309" y="90" width="7" height="26" rx="2" opacity="0.35"/><rect x="320" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="331" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="342" y="90" width="7" height="26" rx="2" opacity="0.9"/><rect x="353" y="90" width="7" height="26" rx="2" opacity="0.9"/></g><text x="210" y="150" font-family="Inter,sans-serif" font-size="13" fill="#8aa0ad">Backups</text><g font-family="Inter,sans-serif" font-size="12" fill="#e7f2e9"><circle cx="216" cy="172" r="4" fill="#35f58c"/><text x="228" y="176">Today, 02:00</text><circle cx="216" cy="196" r="4" fill="#35f58c"/><text x="228" y="200">Yesterday, 02:00</text><circle cx="216" cy="220" r="4" fill="#35f58c"/><text x="228" y="224">Restore tested</text></g><rect x="210" y="244" width="150" height="26" rx="13" fill="#06140c" stroke="#35f58c"/><text x="285" y="261" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#35f58c">All systems running</text></svg></div>
+  </div>
+ </section>
+ <section class="band"><div class="wrap"><div class="head"><h2>What we build</h2></div><div class="build"><div><h3>Hosting</h3><p>Fast, secure hosting set up and paid in your name.</p></div><div><h3>Updates and security fixes</h3><p>We keep everything up to date so old holes don&#x27;t stay open.</p></div><div><h3>Daily backups</h3><p>Backups every day, and we test that they can be restored.</p></div><div><h3>Uptime alerts</h3><p>We get an alert if your site or system goes down, often before you notice.</p></div><div><h3>Small changes</h3><p>Text, photos, prices and small features, done for you.</p></div><div><h3>Staff help</h3><p>Answers and short training when someone new joins.</p></div></div></div></section>
+ <section class="band" id="care-work"><div class="wrap"><div class="head"><h2>Work</h2><p class="lead">One real client so far, and room for yours.</p></div><div class="work">
+    <article class="card stk ph" style="--i:0">
+     <div class="info"><div class="tags"><span class="tag">Open slot</span></div><h3>Your website or system, looked after</h3><p>Already have a website or software someone else built? Tell us what it runs on and we&#x27;ll tell you honestly what it needs.</p><a class="btn" href="#contact" data-pick="Care &amp; support">Talk about care</a></div>
+     <div class="dev"><div class="mon"><div class="scr"><div class="phs">Your project here</div></div><div class="neck"></div><div class="foot"></div></div><p class="small cap">Open slot</p></div>
+    </article>
+ </div></div></section>
+ <section class="band"><div class="wrap"><div class="head"><h2>A month with us</h2></div><div class="cols"><div><h3>Every day</h3><p>Backups run and uptime is watched.</p></div><div><h3>Every month</h3><p>Updates, security fixes and the small changes you asked for.</p></div><div><h3>When something breaks</h3><p>You message us on WhatsApp and we fix it, fast.</p></div></div></div></section>
+ 
+ <section class="band"><div class="wrap"><div class="head"><h2>How it runs</h2></div><ol class="steps"><li><span class="wk">Step 1</span><h3>Check</h3><p>We look at what you have and what it runs on.</p></li><li><span class="wk">Step 2</span><h3>Set up</h3><p>Backups, alerts and access, in your name.</p></li><li><span class="wk">Step 3</span><h3>Look after</h3><p>Updates, fixes and changes every month.</p></li><li><span class="wk">Step 4</span><h3>Report</h3><p>A short note on what we did and anything to watch.</p></li></ol></div></section>
+ <section class="band"><div class="wrap"><h2 style="margin-bottom:24px">Questions</h2><div class="faqs"><details><summary>Can you look after a site someone else built?</summary><p>Usually, yes. We check it first and tell you honestly if anything needs fixing before we take it on.</p></details><details><summary>Who owns the hosting and domain?</summary><p>You do. They are registered and paid in your name, and we work on them for you.</p></details><details><summary>What if my website goes down?</summary><p>Care plans include alerts, so we usually know before you do and fix it.</p></details></div></div></section>
+ <section class="band acta"><div class="wrap"><div class="status"><span><span class="dot"></span>Taking new projects</span></div><h2>Like what's behind this door?<span>Let's talk about yours.</span></h2><a class="btn main arrow" href="#contact" data-pick="Care &amp; support">Talk about care<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div></section>
  <section class="band nextband"><div class="wrap nextgrid">
   <a class="nextdoor" href="#websites"><span>Next door</span><b>Websites</b></a>
-  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Export-ready">Talk about exporting<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
+  <div class="cta"><a class="btn main arrow" href="#contact" data-pick="Care &amp; support">Talk about care<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="#doors">All doors</a></div>
  </div></section>
 </div>
 
@@ -1041,14 +1024,12 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
   <div class="wrap narrow">
    <div class="plist">
     <div><div><h3>Starter website</h3><p>A simple website of up to 5 pages, with a WhatsApp button and Google Map.</p></div><b><small>from</small> LKR 35,000</b></div>
-    <div><div><h3>Brand kit</h3><p>Logo, colours, fonts, business card, letterhead and a one-page brand guide.</p></div><b><small>from</small> LKR 25,000</b></div>
-    <div><div><h3>Monthly marketing</h3><p>Regular social media posts with a monthly report.</p></div><b><small>from</small> LKR 18,000 <small>a month</small></b></div>
    </div>
    <div class="talk">
-    <div><h3>Business software, export packages and bigger projects</h3><p>These depend on what you need, so we price them with you. Tell us about your business and we'll suggest an option that fits your budget.</p></div>
+    <div><h3>Business software, export systems, care plans and bigger projects</h3><p>These depend on what you need, so we price them with you. Tell us about your business and we'll suggest an option that fits your budget.</p></div>
     <a class="btn main arrow" href="#contact">Let&#x27;s talk<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
    </div>
-   <p class="note">Domain, hosting, printing and ad money are paid directly by you, in your name. We ask for a deposit before work starts and agree everything in writing first.</p>
+   <p class="note">Domain and hosting are paid directly by you, in your name. We ask for a deposit before work starts and agree everything in writing first.</p>
   </div>
  </section>
 </div>
@@ -1077,9 +1058,8 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
       <option>Not sure yet, I'd like advice</option>
       <option>Website</option>
       <option>Business software</option>
-      <option>Brand &amp; packaging</option>
-      <option>Marketing &amp; care</option>
-      <option>Export-ready</option>
+      <option>Export systems</option>
+      <option>Care &amp; support</option>
      </select>
     </label>
     <label class="f" for="c-msg">Tell us about your business<textarea id="c-msg" maxlength="3000" placeholder="What you sell, who your customers are, and what you'd like to improve."></textarea></label>
@@ -1107,7 +1087,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <p class="lead">Tell us what you sell and what you'd like to change. We reply within 5 hours, Monday to Saturday, with honest advice.</p>
    <div class="cta"><a class="btn main arrow" href="#contact">Start a project<span class="badge"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a><a class="btn" href="https://wa.me/94766537523" target="_blank" rel="noopener noreferrer">WhatsApp us</a><a class="btn" href="mailto:forvanta.solutions@gmail.com">Email us</a></div>
    <div class="fgrid">
-    <div><h3>Doors</h3><ul><li><a href="#websites">Websites</a></li><li><a href="#software">Business software</a></li><li><a href="#brand">Brand &amp; packaging</a></li><li><a href="#marketing">Marketing &amp; care</a></li><li><a href="#export">Export-ready</a></li></ul></div>
+    <div><h3>Doors</h3><ul><li><a href="#websites">Websites</a></li><li><a href="#software">Business software</a></li><li><a href="#export">Export systems</a></li><li><a href="#care">Care &amp; support</a></li></ul></div>
     <div><h3>Navigate</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">How a project goes</a></li><li><a href="#prices">Prices</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <div><h3>Contact</h3><ul><li><span class="dot"></span>Taking new projects</li><li><a href="https://wa.me/94766537523" target="_blank" rel="noopener noreferrer">+94 76 653 7523</a></li><li><a href="mailto:forvanta.solutions@gmail.com">forvanta.solutions@gmail.com</a></li><li>Sri Lanka time (GMT+5:30)</li><li>Now: <span id="clock2">--:--</span></li><li id="openNow"></li></ul></div>
    </div>
@@ -1132,7 +1112,7 @@ html.js body:not(.loaded) .hhero *{animation-play-state:paused!important}
    <div class="ttop"><span>Forvanta Solutions</span><span>No. 01</span></div>
    <div class="temb"><span class="ring"></span><svg width="64" height="64" viewBox="0 0 40 40" aria-hidden="true" style="color:var(--acc)"><path d="M3 5H36L22 18L15 11H25L21 15L12 24Z" fill="currentColor"/><path d="M3 13L20 30L36 13L20 38Z" fill="currentColor" opacity=".64"/></svg></div>
    <h3>Engineering smarter businesses</h3>
-   <ul class="stats"><li><span>Websites</span><i style="--v:92"></i><b>92</b></li><li><span>Business software</span><i style="--v:86"></i><b>86</b></li><li><span>Brand &amp; packaging</span><i style="--v:88"></i><b>88</b></li><li><span>Marketing</span><i style="--v:80"></i><b>80</b></li><li><span>Export packages</span><i style="--v:84"></i><b>84</b></li></ul>
+   <ul class="stats"><li><span>Websites</span><i style="--v:92"></i><b>92</b></li><li><span>Business software</span><i style="--v:88"></i><b>88</b></li><li><span>Export systems</span><i style="--v:84"></i><b>84</b></li><li><span>Care &amp; support</span><i style="--v:90"></i><b>90</b></li></ul>
    <dl class="tmeta"><div><dt>Based in</dt><dd>Sri Lanka</dd></div><div><dt>Works</dt><dd>On site or remotely</dd></div><div><dt>Replies</dt><dd>Within 5 hours</dd></div></dl>
   </div>
   <span class="shine" aria-hidden="true"></span><span class="burn" aria-hidden="true"></span>
@@ -1227,7 +1207,7 @@ else {
 }
 
 /* flip calendar of what we build */
-const WORDS = ["Websites", "Business software", "Brands & packaging", "Marketing", "Export systems"];
+const WORDS = ["Websites", "Business software", "Online shops", "Export systems", "Care & support"];
 let wi = 0, calT = 0, turning = false;
 const cal = $("#cal"), calO = $("#calO"), calU = $("#calU"), calN = $("#calN");
 
@@ -1397,7 +1377,7 @@ let walking = false;
 const focusDoor = li => {
   if (!canHover || walking) return;
   const d = JSON.parse(li.dataset.info);
-  dinfo.innerHTML = `<h3>${esc(d.name)}</h3><p>${esc(d.sub)}</p><ul>${d.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  dinfo.innerHTML = `<p>${esc(d.sub)}</p><h3>${esc(d.name)}</h3><em>${esc(d.idea || "")}</em><ul>${d.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
   const hr = hall.getBoundingClientRect(), r = li.querySelector(".dbtn").getBoundingClientRect();
   const right = r.left + r.width / 2 < hr.left + hr.width * 0.6;
   dinfo.style.left = right ? (r.right - hr.left + 36) + "px" : "auto";
